@@ -1,13 +1,13 @@
 ## Wireframe
 
-홈 화면 / 로그인 창 / 회원가입 창
+### -[ ] 홈 화면 / 로그인 창 / 회원가입 창
 
 ![1](https://user-images.githubusercontent.com/83918185/156266021-34c5422f-e69a-4071-a368-7a5ad0bfb0a8.png)
 
 
 ***
 
-- 나의 레시피 / 레시피 상세페이지 / 레시피 수정 페이지
+### -[ ] 나의 레시피 / 레시피 상세페이지 / 레시피 수정 페이지
 
 ![2](https://user-images.githubusercontent.com/83918185/156266051-51e6e753-4fba-4e0f-bd35-82a4b46e08df.png)
 
