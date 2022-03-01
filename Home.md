@@ -2,11 +2,7 @@
 
 MARE : My Recipe 의 줄임말입니다.
 
-***
-
 ## LOGO
-
-***
 
 ## About
 
