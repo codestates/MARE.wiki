@@ -1,6 +1,6 @@
 ## Wireframe
 
-### - 홈 화면 / 로그인 창 / 회원가입 창
+###-홈 화면 / 로그인 창 / 회원가입 창
 
 ![1](https://user-images.githubusercontent.com/83918185/156266021-34c5422f-e69a-4071-a368-7a5ad0bfb0a8.png)
 
