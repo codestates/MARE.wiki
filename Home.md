@@ -4,6 +4,8 @@ MARE : My Recipe 의 줄임말입니다.
 
 ## LOGO
 
+![youtube_profile_image](https://user-images.githubusercontent.com/83918185/156145623-f7d324c4-c19b-43e5-bc42-29412c274ee3.png)
+
 ## About
 
 혹시 두달전에 만든 김치찌개의 레시피를 기억하시나요?
