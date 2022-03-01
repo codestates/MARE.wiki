@@ -1,1 +1,1 @@
-Welcome to the MARE wiki!
+#. Welcome to the MARE wiki!
