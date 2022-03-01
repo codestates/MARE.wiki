@@ -4,7 +4,7 @@ MARE : My Recipe 의 줄임말입니다.
 
 ## LOGO
 
-![youtube_profile_image](https://user-images.githubusercontent.com/83918185/156145623-f7d324c4-c19b-43e5-bc42-29412c274ee3.png)
+![Team LOGO](https://user-images.githubusercontent.com/83918185/156264639-c493d39c-25ba-4232-a6ca-3e8ea95e0bc0.png)
 
 ## About
 
