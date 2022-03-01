@@ -21,3 +21,13 @@
 ##  PR 형식 (의견 진행중)
 
 ##  Issue 형식 (의견 진행중)
+
+## 변수 이름 
+- Camel-case
+- clientLogin
+
+## 파일 & 생성자 이름 
+- Pascal-case
+- ClientSide
+
+## npm & node version 통일 (작업 시작시 팀원들 끼리 최신화 업데이트 후 작성 예정)
