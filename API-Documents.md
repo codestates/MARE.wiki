@@ -1,4 +1,4 @@
-## API Documents 작업 링크 ( 이미지 업로드 예정 )
+## API Documents 링크 _ (gitbook 사용)
 
 API 링크 : https://undefined-180.gitbook.io/mares-api-document-feat.-waat/mare 
 
@@ -53,5 +53,36 @@ API 링크 : https://undefined-180.gitbook.io/mares-api-document-feat.-waat/mare
 ![userisvalid](https://user-images.githubusercontent.com/83918185/156269318-7fae45bf-21c8-4c33-b2eb-a133c5c286b7.png)
 ![userisvalid_2](https://user-images.githubusercontent.com/83918185/156269325-9de84dc5-7209-43a8-ade6-48dbc2e758ee.png)
 
+***
 
+## Recipe's Content
 
+![Recipe_content](https://user-images.githubusercontent.com/83918185/156269431-c35e441e-3054-4681-8c17-3faf1ab4cfb6.png)
+
+***
+
+## Recipe Upload
+
+![Recipe_Upload](https://user-images.githubusercontent.com/83918185/156269473-06292478-d5e9-493a-8597-9400237d4eef.png)
+![Recipe_Upload_2](https://user-images.githubusercontent.com/83918185/156269486-7204ee93-9027-46d6-9e0b-754166981433.png)
+
+***
+
+## Recipe Delete
+
+![Recipe_delete_!](https://user-images.githubusercontent.com/83918185/156269518-469d511d-d971-48d1-8419-42ea2140950f.png)
+![Recipe_delete_2](https://user-images.githubusercontent.com/83918185/156269573-b7f102cc-9f14-4ea0-bc64-c2628eeb4177.png)
+
+***
+
+## Recipe Modify
+
+![Recipe_Modify_1](https://user-images.githubusercontent.com/83918185/156269622-84133d1f-4518-4f2a-b98c-e96d0f649dbe.png)
+![Recipe_Modify_2](https://user-images.githubusercontent.com/83918185/156269709-b59d8073-95c1-4394-a710-a2006b4152d8.png)
+
+***
+
+## Toggle bookmark
+
+![Recipe_bookmark_2](https://user-images.githubusercontent.com/83918185/156269758-9d9884a2-252e-4af9-9f0e-9432aa42b427.png)
+![Recipe_bookmark_3](https://user-images.githubusercontent.com/83918185/156269749-fd06a5b3-d7d7-4291-995a-7a9dd43dd267.png)
