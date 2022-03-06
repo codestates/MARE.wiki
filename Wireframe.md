@@ -1,5 +1,9 @@
-## Wireframe
+## Wireframe Overview
 
+![image](https://user-images.githubusercontent.com/75164778/156922697-a8ed2cf1-e605-49c8-9914-8ac530cecc8e.png)
+[Figma 프로젝트 주소](https://www.figma.com/file/GaIfPSVp7Db7mIBuw3k59K/MARE---%EB%A7%88%EB%A0%88?node-id=0%3A1)
+
+## Wireframe Details
 ### 홈 화면 / 로그인 창 / 회원가입 창
 
 ![1](https://user-images.githubusercontent.com/83918185/156266021-34c5422f-e69a-4071-a368-7a5ad0bfb0a8.png)
