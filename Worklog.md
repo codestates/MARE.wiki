@@ -30,6 +30,7 @@ POSITION<br>
 - "nicknamechange" componenet 구현
 - 로그인 기능 구현
 - 회원 탈퇴 기능 구현
+- 로고 제작
 
 </div>
 </details>
