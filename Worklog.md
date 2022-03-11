@@ -86,7 +86,7 @@ POSITION<br>
 - AWS EC2를 이용한 서버 배포
 - 도메인 구입 후 클라이언트 source URL과 연결
 
-** 4. 프로젝트**
+**4. 프로젝트**
 - RESTful API 디자인
 - gitbook을 이용한 API 문서화
 
