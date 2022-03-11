@@ -24,9 +24,10 @@ POSITION<br>
 <summary>WORKS</summary>
 <div markdown="1">
 
-- A 구현
-- B 구현
-- C 구현
+- mypage componenet 구현
+- login componenet 구현
+- usrinfo componenet 구현
+- nicknamechange componenet 구현
 
 </div>
 </details>
