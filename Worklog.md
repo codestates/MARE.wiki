@@ -71,22 +71,22 @@ POSITION<br>
 <summary>WORKS</summary>
 <div markdown="1">
 
-#### 1. 사용자 CRUD API 구현
+**1. 사용자 CRUD API 구현**
 - 로컬 회원가입 및 회원탈퇴, 로그인 및 로그아웃 API 구현
   - JWT토큰을 이용한 정보 인가
   - bcrypt를 이용한 패스워드 암호화
 - 회원정보 확인 및 회원정보 수정 API 구현
 - 이메일, 닉네임 중복확인 및 패스워드 확인 API 구현
 
-#### 2. Recipe CRUD API 구현
+**2. Recipe CRUD API 구현**
 - 레시피 요청, 생성, 수정, 삭제 API 구현
 - 레시피 bookmark기능(즐겨찾기) API 구현
 
-#### 3. AWS 서버 배포
+**3. AWS 서버 배포**
 - AWS EC2를 이용한 서버 배포
 - 도메인 구입 후 클라이언트 source URL과 연결
 
-#### 4. 프로젝트
+** 4. 프로젝트**
 - RESTful API 디자인
 - gitbook을 이용한 API 문서화
 
