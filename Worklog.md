@@ -7,9 +7,9 @@ POSITION<br>
 <summary>WORKS</summary>
 <div markdown="1">
 
-- A 구현
-- B 구현
-- C 구현
+- 비밀번호 입력 페이지 구현
+- 비밀번호 수정 페이지 구현
+
 
 </div>
 </details>
