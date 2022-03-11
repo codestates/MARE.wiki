@@ -69,7 +69,7 @@ POSITION<br>
 
 <details>
 <summary>WORKS</summary>
-<div markdown="1">
+<div markdown="1"><br>
 
 **1. 사용자 CRUD API 구현**
 - 로컬 회원가입 및 회원탈퇴, 로그인 및 로그아웃 API 구현
