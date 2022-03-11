@@ -28,6 +28,8 @@ POSITION<br>
 - "login" componenet 구현
 - "userinfo" componenet 구현
 - "nicknamechange" componenet 구현
+- 로그인 기능 구현
+- 회원 탈퇴 기능 구현
 
 </div>
 </details>
